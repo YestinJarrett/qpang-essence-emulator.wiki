@@ -10,8 +10,8 @@ __To find out more about all of the different skill cards QPang has to offer, ta
 
 ## Class: Bronze
 * ### Chaos
-Confuse the opponent by changing their keyboard controls for a short period of time.       
-**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
+  Confuse the opponent by changing their keyboard controls for a short period of time.       
+  **Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0026_s.png)
 
