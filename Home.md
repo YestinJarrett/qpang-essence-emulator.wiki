@@ -24,3 +24,8 @@ The target enemy player will not be able to perform special actions (rolling, do
 **Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0004_s.png)     
+
+### Iron Wall
+Become a moving wall for 20 seconds. You can not attack when this skill is active.      
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
