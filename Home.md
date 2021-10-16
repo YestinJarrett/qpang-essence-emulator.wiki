@@ -69,7 +69,7 @@ One hit kill with a melee weapon. When done successfully skill will disappear.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
 
-### PocketSize
+### Pocket Size
 Reduces character size for 15 seconds. Increases HP by 50% and Speed 50%.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0007_s.png)
@@ -78,3 +78,16 @@ Reduces character size for 15 seconds. Increases HP by 50% and Speed 50%.
 Reflects skills from opponents back onto them.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0013_s.png)
+
+### Replay *(coming soon)*
+Revive at respawn location instantly after death.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0014_s.png)
+
+### Skill Seal 
+Make others unable to use their skills.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0017_s.png)
+
+### Stunt Up
+Enables a fast stunt action. Reduces 25% damage when performing this stunt when attacked. This skill will last for 30 seconds.
