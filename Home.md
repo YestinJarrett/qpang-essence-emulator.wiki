@@ -70,6 +70,6 @@ One hit kill with a melee weapon. When done successfully skill will disappear.
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
 
 ### PocketSize
-One hit kill with a melee weapon. When done successfully skill will disappear.
+Reduces character size for 15 seconds. Increases HP by 50% and Speed 50%.
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0007_s.png)
