@@ -19,7 +19,7 @@ The crosshair of the target enemy player will be increased by 75% for 15 seconds
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0003_s.png)           
 
-### Shackles         
+### Sealing Actions         
 The target enemy player will not be able to perform special actions (rolling, double jumping, etc...) for 15 seconds.      
 **Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
 
@@ -30,17 +30,23 @@ Become a moving wall for 20 seconds. You can not attack when this skill is activ
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
 
-### Shield *(soon to be implemented)*
+### Energy Shield *(soon to be implemented)*
 Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0011_s.png)   
 
-### Strong Soul *(soon to be implemented)*
+### Mental Up *(soon to be implemented)*
 Protects you from explosion damage for 30 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
 
-### Camouflage
-Make yourself invisible for 15 seconds. You can move around but, when you pick up an item, get attacked or roll, the skill will be cancelled.
+### Invisible
+Make yourself invisible for 15 seconds. You can move around but when you pick up an item, get attacked or roll, the skill will be cancelled.
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)  
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)
+
+### Undercover
+Go undercover by making a team member look like the opposite team for 15 seconds.
+**Note:** The target team member must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0024_s.png)
