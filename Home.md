@@ -29,3 +29,8 @@ The target enemy player will not be able to perform special actions (rolling, do
 Become a moving wall for 20 seconds. You can not attack when this skill is active.      
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
+
+### Shield *not implemented yet*
+Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_00011_s.png)   
