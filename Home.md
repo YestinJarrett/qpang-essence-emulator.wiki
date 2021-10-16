@@ -73,3 +73,8 @@ One hit kill with a melee weapon. When done successfully skill will disappear.
 Reduces character size for 15 seconds. Increases HP by 50% and Speed 50%.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0007_s.png)
+
+### Rainbow Reflect
+Reflects skills from opponents back onto them.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0013_s.png)
