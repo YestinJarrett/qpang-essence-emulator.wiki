@@ -4,7 +4,7 @@ Welcome to the qpang-essence-emulator wiki!
 To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have asto raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
 
 ## Bronze
-### Hawk-eye         
+### Hawk-eye *(temporarily disabled)*        
 Perfect accuracy for 5 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0001_s.png)           
