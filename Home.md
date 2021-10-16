@@ -14,14 +14,14 @@ Your gun's fire rate increases with 25%.
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0002_s.png)           
 
 ### Rage         
-The crosshair of the target enemy player will be increased by 75% for 15 seconds. This will cause the accuracy to drop.       
-**Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
+The crosshair of the opponent will be increased by 75% for 15 seconds. This will cause the accuracy to drop.       
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0003_s.png)           
 
 ### Sealing Actions         
-The target enemy player will not be able to perform special actions (rolling, double jumping, etc...) for 15 seconds.      
-**Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
+The opponent will not be able to perform special actions (rolling, double jumping, etc...) for 15 seconds.      
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0004_s.png)     
 
@@ -30,12 +30,12 @@ Become a moving wall for 20 seconds. You can not attack when this skill is activ
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
 
-### Energy Shield *(soon to be implemented)*
+### Energy Shield *(coming soon)*
 Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0011_s.png)   
 
-### Mental Up *(soon to be implemented)*
+### Mental Up *(coming soon)*
 Protects you from explosion damage for 30 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
@@ -45,8 +45,19 @@ Make yourself invisible for 15 seconds. You can move around but when you pick up
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)
 
-### Undercover
+### Undercover *(coming soon)*
 Go undercover by making a team member look like the opposite team for 15 seconds.
 **Note:** The target team member must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0024_s.png)
+
+### Trap
+Make the opponents team member look like your team member for 15 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0025_s.png)
+
+### Chaos
+Confuse the opponent by changing their keyboard controls for a short period of time. 
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0026_s.png)
