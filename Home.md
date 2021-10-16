@@ -90,7 +90,7 @@ Make the opponent unable to use their skills.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0017_s.png)
 
-### Stunt Up
+### Stunt Up *(coming soon)*
 Enables a fast stunt action. Reduces 25% damage when performing this stunt when attacked. This skill will last for 30 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0015_s.png)
