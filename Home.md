@@ -72,7 +72,7 @@ Go undercover by making a team member look like the opposite team for 15 seconds
 
 ## Class: Silver
 ### Assassin
-One hit kill with a melee weapon. When done successfully skill will disappear.
+One hit kill with a melee weapon. When done successfully skill will disappear. This skill allows you to kill batteryman, zilla or the last weapon in one blow.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
 
