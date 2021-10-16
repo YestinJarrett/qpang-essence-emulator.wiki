@@ -30,7 +30,12 @@ Become a moving wall for 20 seconds. You can not attack when this skill is activ
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
 
-### Shield *not implemented yet*
+### Shield *soon to be implemented*
 Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0011_s.png)   
+
+### Strong Soul *soon to be implemented*
+Protects you from explosion damage for 30 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
