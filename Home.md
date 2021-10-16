@@ -85,9 +85,55 @@ Revive at respawn location instantly after death.
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0014_s.png)
 
 ### Skill Seal 
-Make others unable to use their skills.
+Make the opponent unable to use their skills.
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0017_s.png)
 
 ### Stunt Up
 Enables a fast stunt action. Reduces 25% damage when performing this stunt when attacked. This skill will last for 30 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0015_s.png)
+
+### Team Cheer
+All allies gain unlimited stamina for 15 seconds. Halves stamina after the duration.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0019_s.png)
+
+### Weapon Seal
+Make the opponent unable to change their weapons.
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0018_s.png)
+
+## Gold
+### Blessing *(coming soon)*
+Grants an energy shield to the entire team.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0022_s.png)
+
+### Energy
+Use this to sacrifice your HP (reduce your HP to 1) and regenerate all team members HP 5 points per second for a certain time. 
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0023_s.png)
+
+### Trade-off *(coming soon)*
+Sacrifice all your skill points to reduce the opponents skill points by 1 (applies to the whole enemy team).   
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0021_s.png)
+
+## Rainbow
+### BatteryMan
+Your character will transform into BatteryMan for 40 seconds. Giving you 500 HP and a chainlight weapon.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0008_s.png)
+
+### Giant Beast
+Your character will transform into Zilla for 40 seconds. Giving you 600 HP and poisonous breath.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0009_s.png)
+
+### Last Weapon
+Your character will transform into the Last Weapon for 40 seconds. Giving you 2000 HP and nukes.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0010_s.png)
