@@ -1,9 +1,11 @@
 Welcome to the qpang-essence-emulator wiki!
 
-# SkillCards
-To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have asto raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
+# Skill cards
+To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have to raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
 
-## Bronze
+Look below to see the different classes of skill cards.
+
+## Class: Bronze
 ### Chaos
 Confuse the opponent by changing their keyboard controls for a short period of time.       
 **Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
@@ -63,7 +65,7 @@ Go undercover by making a team member look like the opposite team for 15 seconds
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0024_s.png)
 
-## Silver
+## Class: Silver
 ### Assassin
 One hit kill with a melee weapon. When done successfully skill will disappear.
 
@@ -106,7 +108,7 @@ Make the opponent unable to change their weapons.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0018_s.png)
 
-## Gold
+## Class: Gold
 ### Blessing *(coming soon)*
 Grants an energy shield to the entire team.
 
@@ -122,7 +124,7 @@ Sacrifice all your skill points to reduce the opponents skill points by 1 (appli
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0021_s.png)
 
-## Rainbow
+## Class: Rainbow
 ### BatteryMan
 Your character will transform into BatteryMan for 40 seconds. Giving you 500 HP and a chainlight weapon.
 
