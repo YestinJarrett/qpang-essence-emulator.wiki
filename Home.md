@@ -39,3 +39,6 @@ Deploy an invisible shield for 8 seconds. Can not shield short range; back and s
 Protects you from explosion damage for 30 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
+
+### Camouflage
+Make yourself invisible for 15 seconds. You can move around but, when you pick up an item, get attacked or roll, the skill will be cancelled.
