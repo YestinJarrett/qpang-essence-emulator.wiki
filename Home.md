@@ -1,6 +1,26 @@
 Welcome to the qpang-essence-emulator wiki!
 
 # SkillCards
-To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have to raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
+To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have asto raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
 
-## RapidFire
+## Bronze
+### Hawk-eye         
+Perfect accuracy for 5 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0001_s.png)           
+### Rapid fire         
+Your gun's fire rate increases with 25%.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0002_s.png)           
+
+### Rage         
+The crosshair of the target enemy player will be increased by 75% for 15 seconds. This will cause the accuracy to drop.       
+**Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0003_s.png)           
+
+### Shackles         
+The target enemy player will not be able to perform special actions (rolling, double jumping, etc...) for 15 seconds.      
+**Note:** The target enemy player must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0004_s.png)     
