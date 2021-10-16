@@ -4,20 +4,47 @@ Welcome to the qpang-essence-emulator wiki!
 To use a skill, you have to equip the skill card. You can obtain skill cards in the game or you can purchase them in the card shop (lobby). To use skill cards, you have asto raise skill gauge (increase skill gauge) by attacking or by being attacked in the game. There are 4 different skill card classes (Rainbow, Gold, Silver and Bronze). You need more skill points to use higher class skill cards.
 
 ## Bronze
+### Chaos
+Confuse the opponent by changing their keyboard controls for a short period of time. 
+**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0026_s.png)
+
+### Energy Shield *(coming soon)*
+Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0011_s.png)   
+
 ### Hawk-eye *(temporarily disabled)*        
 Perfect accuracy for 5 seconds.
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0001_s.png)           
-### Rapid fire         
-Your gun's fire rate increases with 25%.
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0001_s.png)    
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0002_s.png)           
+### Iron Wall
+Become a moving wall for 20 seconds. You can not attack when this skill is active.      
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
+
+### Invisible
+Make yourself invisible for 15 seconds. You can move around but when you pick up an item, get attacked or roll, the skill will be cancelled.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)
+
+### Mental Up *(coming soon)*
+Protects you from explosion damage for 30 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
 
 ### Rage         
 The crosshair of the opponent will be increased by 75% for 15 seconds. This will cause the accuracy to drop.       
 **Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0003_s.png)           
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0003_s.png)   
+       
+### Rapid fire         
+Your gun's fire rate increases with 25%.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0002_s.png)                   
 
 ### Sealing Actions         
 The opponent will not be able to perform special actions (rolling, double jumping, etc...) for 15 seconds.      
@@ -25,25 +52,10 @@ The opponent will not be able to perform special actions (rolling, double jumpin
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0004_s.png)     
 
-### Iron Wall
-Become a moving wall for 20 seconds. You can not attack when this skill is active.      
+### Trap
+Make the opponents team member look like your team member for 15 seconds.
 
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0006_s.png)     
-
-### Energy Shield *(coming soon)*
-Deploy an invisible shield for 8 seconds. Can not shield short range; back and splash damage.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0011_s.png)   
-
-### Mental Up *(coming soon)*
-Protects you from explosion damage for 30 seconds.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
-
-### Invisible
-Make yourself invisible for 15 seconds. You can move around but when you pick up an item, get attacked or roll, the skill will be cancelled.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0025_s.png)
 
 ### Undercover *(coming soon)*
 Go undercover by making a team member look like the opposite team for 15 seconds.
@@ -51,19 +63,13 @@ Go undercover by making a team member look like the opposite team for 15 seconds
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0024_s.png)
 
-### Trap
-Make the opponents team member look like your team member for 15 seconds.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0025_s.png)
-
-### Chaos
-Confuse the opponent by changing their keyboard controls for a short period of time. 
-**Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0026_s.png)
-
 ## Silver
 ### Assassin
+One hit kill with a melee weapon. When done successfully skill will disappear.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
+
+### PocketSize
 One hit kill with a melee weapon. When done successfully skill will disappear.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
