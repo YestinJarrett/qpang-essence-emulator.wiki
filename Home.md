@@ -37,11 +37,6 @@ Make yourself invisible for 15 seconds. You can move around but when you pick up
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0016_s.png)
 
-### Mental Up *(coming soon)*
-Protects you from explosion damage for 30 seconds.
-
-![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)   
-
 ### Rage         
 The crosshair of the opponent will be increased by 75% for 15 seconds. This will cause the accuracy to drop.       
 **Note:** The opponent must be in in your crosshair to use this skill, otherwise the skill will fail.
@@ -75,6 +70,11 @@ Go undercover by making a team member look like the opposite team for 15 seconds
 One hit kill with a melee weapon. When done successfully skill will disappear. This skill allows you to kill batteryman, zilla or the last weapon in one blow.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0005_s.png)
+
+### Mental Up
+You will receive 50% less damage from launchers (cannons, lasers and snipers) for 30 seconds.
+
+![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0012_s.png)
 
 ### Pocket Size
 Reduces character size for 15 seconds. Increases HP by 50% and Speed 50%.
