@@ -124,7 +124,7 @@ Use this to sacrifice your HP (reduce your HP to 1) and regenerate all team memb
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0023_s.png)
 
-### Trade-off *(coming soon)*
+### Trade-off *(WIP)*
 Sacrifice all your skill points to reduce the opponents skill points by 1 (applies to the whole enemy team).   
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0021_s.png)
