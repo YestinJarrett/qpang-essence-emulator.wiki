@@ -59,7 +59,7 @@ Make the opponents team member look like your team member for 15 seconds.
 
 ![](https://github.com/YestinJarrett/qpang-essence-emulator/blob/master/wiki/skillcards/images/card_skill_0025_s.png)
 
-### Undercover *(coming soon)*
+### Undercover
 Go undercover by making a team member look like the opposite team for 15 seconds.      
 **Note:** The target team member must be in in your crosshair to use this skill, otherwise the skill will fail.
 
